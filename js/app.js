@@ -35,9 +35,9 @@ const DURACION_TOTAL = 600;   // 10 minutos
   });
   $('#coverNames').innerHTML = INTEGRANTES.map((n, i) => `<span style="background:${COLORES[i]}">${n}</span>`).join('');
   const porWho = [1, 2, 3, 4].map(w => S.filter(s => s.who === w));
-  $('#whoBar').innerHTML = porWho.map((l, i) => { const t = l.reduce((a, s) => a + s.time, 0);
+  if ($('#whoBar')) $('#whoBar').innerHTML = porWho.map((l, i) => { const t = l.reduce((a, s) => a + s.time, 0);
     return `<div style="width:${t / DURACION_TOTAL * 100}%; background:${COLORES[i]}; border-right:3px solid #fff"><p style="padding:10px 16px; font-size:24px; font-weight:700; color:#fff">${INTEGRANTES[i]} · ${mmss(t)}</p></div>`; }).join('');
-  $('#whoCards').innerHTML = porWho.map((l, i) => `<div class="card p" style="flex:1; --i:${i + 4}; border-top:8px solid ${COLORES[i]}">
+  if ($('#whoCards')) $('#whoCards').innerHTML = porWho.map((l, i) => `<div class="card p" style="flex:1; --i:${i + 4}; border-top:8px solid ${COLORES[i]}">
       <p class="ct" style="color:${COLORES[i]}">${INTEGRANTES[i]}</p>
       <p class="cx" style="font-size:24px">${l.map(s => s.title).join(' · ')}</p></div>`).join('');
 
