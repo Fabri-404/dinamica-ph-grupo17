@@ -1,7 +1,17 @@
 # Presentación interactiva – Grupo 17
 
+## Link público (para cualquier persona)
+**https://fabri-404.github.io/dinamica-ph-grupo17/**
+Se abre en computadora, tablet o celular, sin instalar nada. Está publicada en GitHub Pages (repositorio `Fabri-404/dinamica-ph-grupo17`).
+Para actualizarla después de editar: copiar los archivos al repositorio y hacer `git push`.
+
+## En celular o tablet
+- **Desliza el dedo** a la izquierda para avanzar y a la derecha para retroceder, o usa los botones de abajo.
+- El botón **Teleprompter** hace lo mismo que la tecla P. En el celular se abre a pantalla completa; para volver, toca **Ver diapositiva**.
+- Gira el celular a horizontal para ver las diapositivas más grandes.
+
 ## Cómo abrirla
-Doble clic en **`index.html`**. Ábrela con **Chrome o Edge**. Funciona sin internet; con internet carga además las tipografías bonitas.
+Doble clic en **`index.html`**. Si se lo pasas a alguien como archivo, hay que enviarle la **carpeta completa** (con `css`, `js` e `img`) comprimida en .zip; solo el `index.html` no funciona. Mejor pásale el link público. Ábrela con **Chrome o Edge**. Funciona sin internet; con internet carga además las tipografías bonitas.
 
 ## Teclas
 | Tecla | Qué hace |
@@ -15,7 +25,7 @@ Doble clic en **`index.html`**. Ábrela con **Chrome o Edge**. Funciona sin inte
 | **F** | Pantalla completa |
 | **?** | Ayuda |
 
-Los botones (Seco/Lluvia, B1–B5, E1–E4…) y los deslizadores del simulador se usan con el **mouse**.
+Los botones (Seco/Lluvia, B1–B5, E1–E4…) y los deslizadores del simulador se usan con el **mouse** o tocando la pantalla. Abajo hay una barra de botones (anterior, siguiente, Teleprompter, lista, pantalla completa, ayuda) que se oculta sola si no mueves el mouse.
 
 ## Teleprompter (tecla P)
 - Muestra **quién habla** (con su color), **qué decir**, el **siguiente** tema y un aviso **⚠ CAMBIO DE EXPOSITOR** cuando le toca al siguiente compañero.
