@@ -33,7 +33,7 @@
   </div>
   <div class="col" style="gap:18px">
     <h1 class="a" style="--i:1">Dinámica del <span class="hl">pH</span> y tratamiento<br>potabilizador del agua</h1>
-    <p class="lead a" style="--i:2">Un modelo en Vensim para ver cómo coagulante, cloro y cal compiten por el pH cuando llueve.</p>
+    <p class="lead a" style="--i:2">Un modelo sencillo en Vensim: qué pasa con la turbidez, el pH y el cloro cuando llueve.</p>
   </div>
   <div class="phscale f" style="--i:3">
     <div class="track"></div>
@@ -51,7 +51,7 @@
     <p class="txt"><b>Grupo 17</b> · Área: Química · II-2026</p>
     <div class="names" id="coverNames"></div>
   </div>
-  <aside class="notes">Buenos días. Somos el Grupo 17 y presentamos la “Dinámica del pH y tratamiento potabilizador del agua”: un modelo en Vensim de una planta potabilizadora. La barra muestra lo que vamos a explicar: en época seca el agua queda en pH 7,2 y con lluvia baja a 6,4.</aside>
+  <aside class="notes">Buenos días. Somos el Grupo 17 y presentamos la “Dinámica del pH y tratamiento potabilizador del agua”: un modelo sencillo en Vensim de una planta potabilizadora. La barra lo resume: en época seca el agua queda en pH 7,2 y con lluvia baja a 6,4.</aside>
 </section>
 
 <!-- ============ 2. ÍNDICE ============ -->
@@ -89,14 +89,14 @@
   <div class="chain" data-step="1">
     <div class="step"><div class="ic"><i data-i="waves"></i></div><p class="st">Más turbidez</p></div><p class="arrow">→</p>
     <div class="step"><div class="ic"><i data-i="drop"></i></div><p class="st">Se gasta el cloro</p></div><p class="arrow">→</p>
-    <div class="step hot"><div class="ic"><i data-i="shield"></i></div><p class="st">Menos desinfección</p></div><p class="arrow">→</p>
-    <div class="step hot"><div class="ic"><i data-i="microbe"></i></div><p class="st">Riesgo de bacterias</p></div>
+    <div class="step hot"><div class="ic"><i data-i="down"></i></div><p class="st">Baja el cloro residual</p></div><p class="arrow">→</p>
+    <div class="step hot"><div class="ic"><i data-i="shield"></i></div><p class="st">Menos protección</p></div>
   </div>
   <div class="card" data-step="2" style="border-left:10px solid var(--teal)">
     <p class="eyebrow">Formulación del problema</p>
-    <p class="txt" style="color:var(--ink); font-style:italic; font-size:30px">¿De qué manera se puede representar el comportamiento dinámico del pH, la turbidez, los coliformes y el cloro residual en una planta potabilizadora, para evaluar las dosis de coagulante, cloro y cal que cumplan la NB 512?</p>
+    <p class="txt" style="color:var(--ink); font-style:italic; font-size:30px">¿De qué manera se puede representar el comportamiento del pH, la turbidez y el cloro residual de una planta potabilizadora cuando llueve, para evaluar las dosis de coagulante, cal y cloro que cumplan la NB 512?</p>
   </div>
-  <aside class="notes">En una planta todo está conectado. Cuando llueve llega agua más turbia, se pone más coagulante, pero el coagulante baja el pH, y con pH bajo coagula peor. (CLIC) Además la turbidez gasta el cloro y hay menos desinfección justo cuando llegan más bacterias. (CLIC) Por eso nos preguntamos: ¿cómo representar el comportamiento del pH, la turbidez, los coliformes y el cloro para evaluar las dosis que cumplan la NB 512?</aside>
+  <aside class="notes">Cuando llueve, llega agua más turbia y se pone más coagulante. Pero el coagulante es ácido: baja el pH, y con pH bajo coagula peor. (CLIC) Además la turbidez gasta el cloro, así que queda menos cloro para proteger el agua. (CLIC) Por eso nos preguntamos: ¿cómo representar el pH, la turbidez y el cloro cuando llueve, para evaluar las dosis que cumplan la NB 512?</aside>
 </section>
 
 <!-- ============ 4. OBJETIVOS ============ -->
@@ -106,7 +106,7 @@
   <div class="row" style="gap:44px; align-items:flex-start">
     <div class="card ok a" style="width:640px; --i:2">
       <p class="eyebrow"><i data-i="target"></i> Objetivo general</p>
-      <p class="txt" style="color:var(--ink); font-size:30px">Desarrollar un modelo de dinámica de sistemas en <b>Vensim</b> que simule el <b>pH</b>, la turbidez, los coliformes y el cloro residual de una planta potabilizadora frente a una <b>lluvia</b> y distintas dosis de coagulante, cloro y cal.</p>
+      <p class="txt" style="color:var(--ink); font-size:30px">Desarrollar un modelo de dinámica de sistemas en <b>Vensim</b> que simule el <b>pH</b>, la turbidez y el cloro residual de una planta potabilizadora frente a una <b>lluvia</b> y distintas dosis de coagulante, cal y cloro.</p>
     </div>
     <div class="col grow" style="gap:16px">
       <p class="eyebrow a" style="--i:2"><i data-i="book"></i> Objetivos específicos = etapas de Forrester</p>
@@ -118,7 +118,7 @@
       <div class="row s" style="align-items:center; gap:22px; --i:8"><span class="tag o" style="width:110px">E8–9</span><p class="txt" style="color:var(--ink)">Validar el modelo y simular escenarios</p></div>
     </div>
   </div>
-  <aside class="notes">Nuestro objetivo general es desarrollar en Vensim un modelo que simule el pH, la turbidez, los coliformes y el cloro de una planta frente a una lluvia. Los seis objetivos específicos siguen las etapas de Forrester: describir, diagrama causal, magnitudes y Forrester, ecuaciones y calibrado, sensibilidad, y validar y usar el modelo.</aside>
+  <aside class="notes">Nuestro objetivo general es hacer en Vensim un modelo que simule el pH, la turbidez y el cloro de una planta cuando llueve. Los seis objetivos específicos siguen las etapas de Forrester: describir, diagrama causal, magnitudes y Forrester, ecuaciones y calibrado, sensibilidad, y validar y usar el modelo.</aside>
 </section>
 
 <!-- ============ 5. MARCO TEÓRICO ============ -->
@@ -137,7 +137,7 @@
       <div class="branch"><div class="stem f" style="--i:4"></div>
         <p class="node a" style="background:var(--orange); --i:4"><i data-i="flask"></i> Aspectos del área: química</p>
         <p class="leaf a" style="--i:5">Coagulante: quita turbidez pero <b>baja el pH</b></p>
-        <p class="leaf a" style="--i:6">Cloro (HOCl): desinfecta mejor con pH bajo</p>
+        <p class="leaf a" style="--i:6">Cloro: desinfecta; la turbidez lo gasta</p>
         <p class="leaf a" style="--i:7">Cal: <b>sube el pH</b></p>
         <p class="leaf a" style="--i:8">NB 512: pH 6,5–9 · ≤ 5 NTU · cloro 0,2–1 mg/L</p></div>
       <div class="branch"><div class="stem f" style="--i:4"></div>
@@ -148,7 +148,7 @@
         <p class="leaf a" style="--i:8">Software Vensim PLE</p></div>
     </div>
   </div>
-  <aside class="notes">El marco teórico tiene tres bases. La metodología de Forrester, según Martínez y Requena, con nueve etapas y su validación. De química, cuatro ideas: el coagulante quita turbidez pero baja el pH, el cloro desinfecta mejor con pH bajo, la cal sube el pH, y la NB 512 pone los límites. Y de sistemas: sistema y modelo, niveles, flujos y bucles, los diagramas causal y de Forrester, y Vensim.</aside>
+  <aside class="notes">El marco teórico tiene tres bases. La metodología de Forrester, de Martínez y Requena, con nueve etapas. De química: el coagulante quita turbidez pero baja el pH, el cloro desinfecta y la turbidez lo gasta, la cal sube el pH, y la NB 512 pone los límites. Y de sistemas: niveles, flujos, bucles, los diagramas causal y de Forrester, y Vensim.</aside>
 </section>
 
 <!-- ============ 6. DESCRIPCIÓN DEL SISTEMA (interactiva) ============ -->
@@ -164,7 +164,7 @@
           <!-- río / fuente -->
           <path d="M20 330 Q 90 300 160 330 T 300 330" stroke="#7FB6D6" stroke-width="30" fill="none" class="agua rio"/>
           <text x="30" y="395" font-size="24" font-weight="700" fill="#10293B">Agua cruda</text>
-          <text x="30" y="425" font-size="22" fill="#45586A" class="t-cruda">60 NTU · 120 coliformes</text>
+          <text x="30" y="425" font-size="22" fill="#45586A" class="t-cruda">60 NTU · pH 7,6</text>
           <!-- tanque -->
           <rect x="330" y="180" width="360" height="300" rx="18" fill="#FFFFFF" stroke="#10293B" stroke-width="4"/>
           <rect x="336" y="240" width="348" height="234" rx="14" fill="#9CCFE0" class="agua tq"/>
@@ -210,7 +210,7 @@
     </div>
   </div>
   <p class="foot">Valores típicos de la NB 512 y la literatura (no hay datos de EPSAS)</p>
-  <aside class="notes">Empezamos el marco aplicativo con la descripción. Simplificamos la planta como un solo tanque: entra agua cruda del río, se dosifican coagulante, cal y cloro, y el agua tratada sale a la red cada cuatro horas. (Hacer clic en LLUVIA) Cuando llueve, el agua llega mucho más turbia, de 60 a 200 NTU, y con más bacterias; por eso el coagulante sube de 21 a 70 miligramos por litro. Ese es el modo de referencia, que se ve en el gráfico: simulamos 72 horas y llueve entre la hora 24 y la 36. Lo esperado es que en época seca todo esté en norma, que con la lluvia empeore y que después se recupere. Como no teníamos datos de EPSAS, usamos valores típicos de la norma y la literatura. Ahora mi compañero sigue con el diagrama causal.</aside>
+  <aside class="notes">Empezamos el marco aplicativo. Vemos la planta como un solo tanque: entra agua del río, se le pone coagulante, cal y cloro, y el agua tratada sale a la red. El agua pasa cuatro horas en el tanque. (Clic en LLUVIA) Cuando llueve, el agua llega más turbia: de 60 a 200 NTU, y el coagulante sube de 21 a 70 miligramos por litro. Simulamos 72 horas y llueve entre la hora 24 y la 36; eso es el modo de referencia del gráfico. Usamos valores típicos de la norma y la literatura. Ahora mi compañero sigue con el diagrama causal.</aside>
 </section>
 
 <!-- ============ 7. DIAGRAMA CAUSAL (interactivo) ============ -->
@@ -219,7 +219,7 @@
   <h2 class="title a" style="--i:1">Del diagrama inicial al ampliado</h2>
   <div class="row grow" style="gap:28px">
     <div class="col" style="width:420px; gap:18px">
-      <div class="btns a" style="--i:2; flex-direction:column"><button class="btn on" data-cmode="ini">1 · Inicial (7 elementos)</button><button class="btn" data-cmode="amp">2 · Ampliado (13 elementos)</button></div>
+      <div class="btns a" style="--i:2; flex-direction:column"><button class="btn on" data-cmode="ini">1 · Inicial (7 elementos)</button><button class="btn" data-cmode="amp">2 · Ampliado (10 elementos)</button></div>
       <div class="card a" style="--i:3; gap:12px">
         <p class="txt"><b style="color:#2A78D6">+</b> se mueven en el mismo sentido</p>
         <p class="txt"><b style="color:#C2410C">−</b> se mueven en sentido contrario</p>
@@ -230,19 +230,19 @@
     <div class="figbox grow causal f" id="causal1" style="--i:2"></div>
   </div>
   <span data-step="1" data-action="causalAmp" style="display:none"></span>
-  <p class="foot">13 elementos · 21 relaciones · archivo Diagrama_Causal_Potabilizacion.mdl</p>
-  <aside class="notes">Con la descripción armamos primero el diagrama causal inicial, con los siete elementos básicos. Una flecha positiva significa que las dos variables se mueven igual; una negativa, que se mueven al revés. Por ejemplo, más coagulante, menos pH. (CLIC) Luego lo ampliamos a 13 elementos y 21 relaciones; lo nuevo está en naranja y explica cómo pasa cada efecto: el coagulante mejora la eficiencia de coagulación, eso aumenta la sedimentación, y la sedimentación quita turbidez.</aside>
+  <p class="foot">10 elementos · 13 relaciones · archivo Diagrama_Causal_Potabilizacion.mdl</p>
+  <aside class="notes">Primero armamos el diagrama causal inicial con siete elementos. Flecha positiva: las dos variables se mueven igual. Negativa: se mueven al revés. Por ejemplo, más coagulante, menos pH. (CLIC) Luego lo ampliamos a diez elementos; lo nuevo, en naranja, explica cómo pasa cada efecto: el pH cambia la eficiencia de coagulación, eso cambia la sedimentación, y la turbidez aumenta el consumo de cloro.</aside>
 </section>
 
 <!-- ============ 8. BUCLES (interactivo) ============ -->
 <section class="slide alt" data-who="2" data-time="30" data-sec="apl" data-title="Bucles de realimentación" data-init="bucles">
   <p class="eyebrow a" style="--i:0">03 · Marco aplicativo · Etapa 2 · Bucles de realimentación</p>
-  <h2 class="title a" style="--i:1">5 bucles depresivos: el sistema se autorregula</h2>
+  <h2 class="title a" style="--i:1">3 bucles depresivos: el sistema se autorregula</h2>
   <div class="row grow" style="gap:28px">
     <div class="col" style="width:470px; gap:14px">
       <div class="btns a" style="--i:2">
         <button class="btn" data-loop="B1">B1</button><button class="btn" data-loop="B2">B2</button><button class="btn" data-loop="B3">B3</button>
-        <button class="btn" data-loop="B4">B4</button><button class="btn" data-loop="B5">B5</button><button class="btn" data-loop="PH">pH conecta</button><button class="btn" data-loop="">Todo</button>
+        <button class="btn" data-loop="PH">pH conecta</button><button class="btn" data-loop="">Todo</button>
       </div>
       <div class="card grow a" style="--i:3; gap:12px">
         <p class="ct" id="loopTitle">Elige un bucle</p>
@@ -255,48 +255,38 @@
   <span data-step="1" data-action="loop:B1" style="display:none"></span>
   <span data-step="2" data-action="loop:B2" style="display:none"></span>
   <span data-step="3" data-action="loop:B3" style="display:none"></span>
-  <span data-step="4" data-action="loop:B5" style="display:none"></span>
-  <span data-step="5" data-action="loop:PH" style="display:none"></span>
-  <p class="foot">Sistema de cuarto orden (4 niveles)</p>
-  <aside class="notes">Encontramos cinco bucles, y los cinco son depresivos porque tienen un número impar de signos negativos: el sistema se autorregula. (CLIC) B1: más turbidez, más sedimentación, y baja la turbidez. (CLIC) B2: si el pH baja, se pone más cal y sube. (CLIC) B3: el cloro elimina las bacterias. (CLIC) B4 y B5 regulan el cloro: el consumo y la dosis del operador. (CLIC) Y lo más importante: el pH conecta todo; la lluvia sube el coagulante, el coagulante baja el pH, y el pH afecta a la coagulación y a la desinfección.</aside>
+  <span data-step="4" data-action="loop:PH" style="display:none"></span>
+  <p class="foot">Sistema de tercer orden (3 niveles)</p>
+  <aside class="notes">Hay tres bucles y los tres son depresivos, porque tienen un número impar de signos negativos: el sistema se autorregula. (CLIC) B1: más turbidez, más sedimentación, y la turbidez baja. (CLIC) B2: si el pH baja, se pone más cal y el pH sube. (CLIC) B3: mientras más cloro hay, más se consume, y el cloro baja. (CLIC) Y lo importante: el pH conecta todo. La lluvia sube el coagulante, el coagulante baja el pH, y con pH bajo se sedimenta peor.</aside>
 </section>
 
 <!-- ============ 9. MAGNITUDES (interactiva) ============ -->
 <section class="slide" data-who="2" data-time="40" data-sec="apl" data-title="Definición precisa de cada magnitud" data-init="magnitudes">
   <p class="eyebrow a" style="--i:0">03 · Marco aplicativo · Etapa 3 · Tabla de magnitudes</p>
-  <h2 class="title a" style="--i:1">42 magnitudes definidas con precisión</h2>
+  <h2 class="title a" style="--i:1">27 magnitudes definidas con precisión</h2>
   <div class="row" style="gap:20px" id="magTiles"></div>
   <div class="scroll grow f" style="--i:5"><table class="t" id="magTable"></table></div>
   <p class="foot">Haz clic en N, F, A o T para filtrar · tabla completa en el informe</p>
-  <aside class="notes">En la tabla de magnitudes definimos cada elemento con su clase, símbolo, definición y unidades. Son 42: 4 niveles, que es lo que se acumula; 11 flujos, lo único que cambia los niveles; 8 auxiliares, como las dosis y los efectos del pH; y 19 tasas o parámetros, como el tiempo de retención o el pH objetivo. (Clic en N para filtrar los niveles, y luego en T para mostrar las tasas con su valor).</aside>
+  <aside class="notes">En la tabla de magnitudes definimos cada elemento con su clase, símbolo, definición y unidades. Son 27: tres niveles, que es lo que se acumula; seis flujos, uno de entrada y uno de salida por nivel; cuatro auxiliares, como las dosis; y catorce tasas, que son los valores fijos, como el tiempo de retención o el pH objetivo. (Clic en N para ver los niveles, y en T para ver las tasas con su valor).</aside>
 </section>
 
 <!-- ============ 10. FORRESTER (interactivo) ============ -->
 <section class="slide alt" data-who="2" data-time="40" data-sec="apl" data-title="Construcción del diagrama de Forrester" data-init="forrester">
   <p class="eyebrow a" style="--i:0">03 · Marco aplicativo · Etapa 4 · Diagrama de Forrester</p>
   <h2 class="title a" style="--i:1">Construido por pasos en Vensim</h2>
-  <div class="row grow" style="gap:28px">
-    <div class="col" style="width:440px; gap:16px">
-      <div class="btns a" style="--i:2; flex-direction:column">
-        <button class="btn on" data-fstep="0">Paso 1 · Niveles</button>
-        <button class="btn" data-fstep="1">Paso 2 · Flujos</button>
-        <button class="btn" data-fstep="2">Paso 3 · Auxiliares y tasas</button>
-      </div>
-      <div class="card a" style="--i:3; gap:14px">
-        <p class="txt"><i data-i="stock" class="lg"></i> <b>Nivel</b>: lo que se acumula</p>
-        <p class="txt"><i data-i="valve" class="lg"></i> <b>Flujo</b>: válvula que cambia el nivel</p>
-        <p class="txt"><i data-i="aux" class="lg"></i> <b>Auxiliar / tasa</b>: ayudan a calcular</p>
-        <p class="txt"><i data-i="shadow" class="lg"></i> <b>Sombra</b>: copia para no cruzar flechas</p>
-        <p class="txt"><i data-i="cloud" class="lg"></i> <b>Nube</b>: fuera del modelo</p>
-      </div>
-      <p class="hint a" style="--i:4">Clic en la imagen para ampliarla</p>
+  <div class="row a" style="--i:2; gap:14px; align-items:center; flex-wrap:wrap">
+    <button class="btn on" data-fstep="0">Paso 1 · Niveles</button>
+    <button class="btn" data-fstep="1">Paso 2 · Flujos</button>
+    <button class="btn" data-fstep="2">Paso 3 · Auxiliares y tasas</button>
+    <div class="row" style="gap:26px; margin-left:auto; font-size:22px; color:var(--ink2, #45586A)">
+      <span><i data-i="stock" class="lg"></i> Nivel</span><span><i data-i="valve" class="lg"></i> Flujo</span><span><i data-i="aux" class="lg"></i> Auxiliar / tasa</span><span><i data-i="shadow" class="lg"></i> Sombra</span><span><i data-i="cloud" class="lg"></i> Nube</span>
     </div>
-    <div class="figbox grow f" style="--i:2"><img id="forrImg" class="zoomable" src="img/fig_forrester_niveles.png" alt="Diagrama de Forrester" style="width:100%; height:100%"></div>
   </div>
+  <div class="figbox grow f" style="--i:3; padding:8px 14px" id="forrSvg"></div>
   <span data-step="1" data-action="fstep:1" style="display:none"></span>
   <span data-step="2" data-action="fstep:2" style="display:none"></span>
   <p class="foot">Archivo: Modelo_Potabilizacion_pH_Forrester.mdl</p>
-  <aside class="notes">El diagrama de Forrester lo construimos por pasos. Primero los cuatro niveles: turbidez, pH, coliformes y cloro. (CLIC) Segundo, los flujos: cada nivel tiene un flujo que entra con el agua cruda, uno que lo limpia, como la sedimentación o la desinfección, y uno que sale con el agua tratada. (CLIC) Tercero, las auxiliares y las tasas, conectadas con flechas de información; las variables entre signos son sombras, copias para no cruzar flechas. Ahora mi compañero explica las ecuaciones.</aside>
+  <aside class="notes">El Forrester lo armamos en tres pasos. Primero los tres niveles: turbidez, pH y cloro residual. (CLIC) Segundo, los flujos: cada nivel tiene solo una entrada y una salida. La turbidez entra con el agua cruda y sale al sedimentar; el pH sube con la cal y baja con el coagulante; el cloro entra con la dosis y sale cuando se consume. (CLIC) Tercero, las auxiliares y las tasas, unidas con flechas de información. Las variables grises son sombras, copias para no cruzar flechas. Ahora mi compañero explica las ecuaciones.</aside>
 </section>
 
 <!-- ============ 11. ECUACIONES (interactiva) ============ -->
@@ -304,25 +294,25 @@
   <p class="eyebrow a" style="--i:0">03 · Marco aplicativo · Etapa 5 · Sistema de ecuaciones</p>
   <h2 class="title a" style="--i:1">Cada nivel: lo que entra menos lo que sale</h2>
   <p class="p" style="--i:2; font:600 44px var(--font-h); color:#F2F7F6; background:var(--ink); border-radius:20px; padding:18px 30px; text-align:center">Nivel(t) = Nivel(t − Dt) + Dt · [ Entradas − Salidas ]</p>
-  <div class="btns a" style="--i:3"><button class="btn on" data-eq="T">Turbidez</button><button class="btn" data-eq="C">Coliformes</button><button class="btn" data-eq="Cl">Cloro residual</button><button class="btn" data-eq="pH">pH</button><button class="btn" data-eq="LK"><i data-i="sliders"></i> Explorador del pH</button></div>
+  <div class="btns a" style="--i:3"><button class="btn on" data-eq="T">Turbidez</button><button class="btn" data-eq="pH">pH</button><button class="btn" data-eq="Cl">Cloro residual</button><button class="btn" data-eq="LK"><i data-i="sliders"></i> Explorador del pH</button></div>
   <div class="row grow" style="gap:28px">
     <div class="card grow" id="eqFlow" style="justify-content:center"></div>
     <div class="card" style="width:760px; gap:8px; padding:22px 28px" id="eqList"></div>
   </div>
-  <div class="row f" style="gap:12px; --i:5; flex-wrap:wrap"><span class="pill">Dt = 1/64 h · Euler · 72 h</span><span class="pill">PULSE = lluvia</span><span class="pill">2 lookups del pH</span><span class="pill">MAX(0,…) = solo si falta</span><span class="pill"><i data-i="check"></i> Units are OK</span></div>
-  <aside class="notes">Del Forrester salen las ecuaciones. Todos los niveles siguen la misma idea: lo que hay ahora es lo que había, más lo que entró menos lo que salió. Por ejemplo, la turbidez sube con el agua cruda y baja con la sedimentación y la salida. (Clic en Coliformes) La desinfección es la ley de Chick-Watson, corregida por el pH. (Clic en pH) Y el pH sube con la cal y baja con el coagulante. La lluvia es una función PULSE y los efectos del pH son tablas lookup.</aside>
+  <div class="row f" style="gap:12px; --i:5; flex-wrap:wrap"><span class="pill">Dt = 1/64 h · Euler · 72 h</span><span class="pill">PULSE = lluvia</span><span class="pill">1 tabla lookup del pH</span><span class="pill">MAX(0,…) = solo si falta</span><span class="pill"><i data-i="check"></i> Units are OK</span></div>
+  <aside class="notes">Del Forrester salen las ecuaciones. Todos los niveles siguen la misma idea: lo que hay ahora es lo que había, más lo que entró, menos lo que salió. La turbidez entra con el agua cruda y sale al sedimentar. (Clic en pH) El pH sube con la cal y baja con el coagulante; la cal se pone solo si el pH está bajo 7,5. (Clic en Cloro) El cloro entra con la dosis y se consume más cuando hay turbidez. La lluvia es una función PULSE. (Clic en Explorador) Y esta tabla muestra cómo coagula según el pH.</aside>
 </section>
 
 <!-- ============ 12. CALIBRADO ============ -->
 <section class="slide alt" data-who="3" data-time="25" data-sec="apl" data-title="Calibrado" data-init="calibrado">
   <p class="eyebrow a" style="--i:0">03 · Marco aplicativo · Etapa 6 · Calibrado</p>
   <h2 class="title a" style="--i:1">Calibrado: en época seca, todo dentro de la NB 512</h2>
-  <div style="display:grid; grid-template-columns:1fr 1fr; gap:24px" id="gauges"></div>
+  <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:24px" id="gauges"></div>
   <div class="card a" style="--i:6; flex-direction:row; align-items:center; gap:18px; flex-wrap:wrap">
-    <p class="txt"><b>Ajustados uno a uno:</b></p><span class="pill">Sedimentación máx. 5 /h</span><span class="pill">Desinfección k = 80</span><span class="pill">Cloro base 1,4 mg/L</span><span class="pill">Ganancia de cal 20</span>
+    <p class="txt"><b>Ajustados uno a uno:</b></p><span class="pill">Sedimentación 5 /h</span><span class="pill">Coagulante 0,35 mg/L por NTU</span><span class="pill">Cloro 1,4 mg/L</span><span class="pill">Ganancia de cal 20</span>
   </div>
   <p class="foot">Equilibrio en época seca (hora 24), calculado en vivo con el modelo</p>
-  <aside class="notes">Calibramos ajustando los parámetros uno por uno, simulando y comparando, hasta que en época seca el agua cumpla la norma. La turbidez queda en 3,67 NTU, bajo el límite de 5; los coliformes en 0,68; el cloro en 0,84, dentro del rango; y el pH en 7,21. La franja verde es lo que permite la norma y la línea es el valor del modelo.</aside>
+  <aside class="notes">Calibramos ajustando los parámetros uno por uno, simulando y comparando, hasta que en época seca el agua cumpla la norma. La turbidez queda en 3,04 NTU, bajo el límite de 5; el pH en 7,21; y el cloro en 0,91 miligramos por litro, dentro del rango. La franja verde es lo que permite la norma.</aside>
 </section>
 
 <!-- ============ 13. SENSIBILIDAD (interactiva) ============ -->
@@ -339,11 +329,11 @@
   <div class="dark" data-step="1" data-action="sens:fdos" style="position:absolute; left:128px; right:128px; bottom:130px; border-radius:24px; padding:30px 44px; display:flex; flex-direction:column; gap:14px; box-shadow:0 20px 60px rgba(0,0,0,.25)">
     <p class="eyebrow">Hallazgo del modelo</p>
     <div class="row" style="align-items:center; gap:24px; flex-wrap:wrap">
-      <p class="chip">+20 % coagulante</p><p class="arr">→</p><p class="chip">pH baja a 6,16</p><p class="arr">→</p><p class="chip">coagula peor</p><p class="arr">→</p><p class="chip" style="background:#FFB27A">turbidez sube: 11,12 → 11,71</p>
+      <p class="chip">+20 % coagulante</p><p class="arr">→</p><p class="chip">pH baja a 6,16</p><p class="arr">→</p><p class="chip">coagula peor</p><p class="arr">→</p><p class="chip" style="background:#FFB27A">turbidez sube: 10,84 → 11,61</p>
     </div>
     <p class="lighttxt">Más coagulante <b>no</b> limpia mejor: es un efecto de realimentación. Si se sube el coagulante, hay que subir la cal.</p>
   </div>
-  <aside class="notes">En la sensibilidad cambiamos tres parámetros un 20 % hacia arriba y hacia abajo. La lluvia es lo que más afecta: la turbidez máxima va de 9,4 a 13,1 NTU. (Clic en Cal) La ganancia de cal controla el pH mínimo. Y en todos los casos el sistema vuelve al equilibrio: los bucles depresivos funcionan. (Clic en Coagulante) Pero aquí hay algo que no esperábamos: con más coagulante la turbidez no baja, sube. (CLIC) ¿Por qué? El coagulante extra baja el pH a 6,16, con ese pH coagula peor y queda más turbidez, de 11,12 a 11,71. Es un efecto de realimentación que solo se ve con dinámica de sistemas.</aside>
+  <aside class="notes">En la sensibilidad cambiamos tres parámetros un 20 % arriba y abajo. La lluvia es lo que más afecta: la turbidez máxima va de 9 a 13 NTU. (Clic en Cal) La ganancia de cal controla el pH mínimo. Y en todos los casos el sistema vuelve al equilibrio. (Clic en Coagulante) Pero aquí hay una sorpresa: con más coagulante la turbidez no baja, sube. (CLIC) ¿Por qué? El coagulante extra baja el pH a 6,16, con ese pH coagula peor y queda más turbidez: de 10,84 a 11,61. Por eso, si se sube el coagulante, también hay que subir la cal.</aside>
 </section>
 
 <!-- ============ 14. EVALUACIÓN ============ -->
@@ -356,13 +346,13 @@
       <div class="card ok p" style="--i:3"><p class="eyebrow">Unidades</p><img src="img/fig_units_check.png" alt="Units are OK" style="width:100%"><p class="ct">Units are OK</p><p class="cx">Ctrl+U: unidades coherentes</p></div>
     </div>
     <div class="card grow p" style="--i:4">
-      <div class="row" style="align-items:flex-end; gap:24px"><p class="eyebrow">Exactitud · error relativo</p><p class="big" id="errMax" style="font-size:96px; margin-left:auto">0,11 %</p></div>
+      <div class="row" style="align-items:flex-end; gap:24px"><p class="eyebrow">Exactitud · error relativo</p><p class="big" id="errMax" style="font-size:96px; margin-left:auto">0,20 %</p></div>
       <p class="cx">Referencia = equilibrio calculado a mano · Error = |referencia − modelo| / referencia × 100</p>
       <table class="t" id="errTable"></table>
       <p class="pill" style="align-self:flex-start">Python (PySD) dio 0,0 % de diferencia con Vensim</p>
     </div>
   </div>
-  <aside class="notes">Evaluamos el modelo con tres pruebas. Estructura: Check Model dice “Model is OK”. Unidades: Units Check dice “Units are OK”. Y exactitud: como no hay datos reales, calculamos a mano el equilibrio y lo comparamos con la simulación; el error relativo máximo es de 0,11 %, así que el modelo es aceptable. Le paso la palabra a mi compañero para usar el modelo.</aside>
+  <aside class="notes">Evaluamos el modelo con tres pruebas. Estructura: Check Model dice “Model is OK”. Unidades: Units Check dice “Units are OK”. Y exactitud: calculamos a mano el equilibrio y lo comparamos con la simulación; el error máximo es de 0,20 %, así que el modelo es aceptable. Le paso la palabra a mi compañero.</aside>
 </section>
 
 <!-- ============ 15. SIMULACIÓN Y ESCENARIOS (interactiva) ============ -->
@@ -376,25 +366,25 @@
       <div class="ctrl"><label>Intensidad de lluvia (NTU) <span id="v_lluvia"></span></label><input type="range" id="s_lluvia" min="0" max="400" step="10"></div>
       <div class="ctrl"><label>Factor de coagulante <span id="v_fdos"></span></label><input type="range" id="s_fdos" min="0.1" max="0.8" step="0.01"></div>
       <div class="ctrl"><label>Ganancia de cal <span id="v_gCal"></span></label><input type="range" id="s_gCal" min="0" max="60" step="1"></div>
-      <div class="ctrl"><label>Dosis base de cloro (mg/L) <span id="v_clBase"></span></label><input type="range" id="s_clBase" min="0" max="4" step="0.1"></div>
+      <div class="ctrl"><label>Dosis de cloro (mg/L) <span id="v_clDosis"></span></label><input type="range" id="s_clDosis" min="0" max="4" step="0.1"></div>
       <div class="ctrl"><label>Tiempo de retención (h) <span id="v_TRH"></span></label><input type="range" id="s_TRH" min="2" max="8" step="0.5"></div>
     </div>
     <div class="col grow" style="gap:10px">
       <div class="sim-grid grow">
         <div class="cbox"><h4>Turbidez (NTU) · máx. 5</h4><svg class="chart grow" id="sT" viewBox="0 0 620 240" preserveAspectRatio="none"></svg></div>
-        <div class="cbox"><h4>Coliformes (UFC/100 mL) · meta &lt; 1</h4><svg class="chart grow" id="sC" viewBox="0 0 620 240" preserveAspectRatio="none"></svg></div>
-        <div class="cbox"><h4>Cloro residual (mg/L) · 0,2–1,0</h4><svg class="chart grow" id="sCl" viewBox="0 0 620 240" preserveAspectRatio="none"></svg></div>
         <div class="cbox"><h4>pH del agua · mín. 6,5</h4><svg class="chart grow" id="sP" viewBox="0 0 620 240" preserveAspectRatio="none"></svg></div>
+        <div class="cbox"><h4>Cloro residual (mg/L) · 0,2–1,0</h4><svg class="chart grow" id="sCl" viewBox="0 0 620 240" preserveAspectRatio="none"></svg></div>
+        <div class="cbox"><h4>Dosis (mg/L) · <span style="color:#B4530A">coagulante</span> y <span style="color:#7446B0">cal</span></h4><svg class="chart grow" id="sD" viewBox="0 0 620 240" preserveAspectRatio="none"></svg></div>
       </div>
       <div class="row" style="gap:14px; align-items:center"><p class="small" style="width:250px"><b>¿Cumple la norma?</b></p><div class="normstrip grow" id="normStrip"></div></div>
       <div class="kpis" id="kpis"></div>
     </div>
   </div>
-  <aside class="notes">Este es el modelo funcionando en vivo. En el escenario base, en época seca todo cumple; con la lluvia la turbidez sube a 11 NTU, el pH baja a 6,39 y el cloro a 0,60, pero los controles reaccionan y a las diez horas de terminar la lluvia vuelve al equilibrio: 82,7 % del tiempo en norma. (Clic en E2) Sin cal, el pH cae a 5,57: la cal es indispensable. (Clic en E3) Con exceso de cloro, el cloro pasa de 1,0: más cloro no es mejor. (Clic en E4) Con control reforzado el pH y el cloro quedan bien, pero la turbidez sigue en 7 NTU: con lluvia fuerte hace falta filtración. (Opcional: mover un deslizador).</aside>
+  <aside class="notes">Este es el modelo funcionando en vivo. En el escenario base, en época seca todo cumple. Con la lluvia la turbidez sube a 10,8 NTU, el pH baja a 6,39 y el cloro a 0,47; abajo a la derecha se ve cómo sube la cal para corregir el pH. Al terminar la lluvia todo vuelve a la norma: 83 % del tiempo en norma. (Clic en E2) Sin cal, el pH cae a 5,57: la cal es indispensable. (Clic en E3) Con 3 mg/L de cloro, el cloro pasa de 1,0: más cloro no es mejor. (Clic en E4) Con más cal y un tanque de seis horas, pH y cloro quedan bien, pero la turbidez sigue en 6,9 NTU: con lluvia fuerte hace falta filtración. (Opcional: mover un deslizador).</aside>
 </section>
 
 <!-- ============ 16. MOSTRAR SOFTWARE ============ -->
-<section class="slide alt" data-who="4" data-time="60" data-sec="apl" data-title="Mostrar software (demo en Vensim)">
+<section class="slide alt" data-who="4" data-time="60" data-sec="apl" data-title="Mostrar software (demo en Vensim)" data-init="software">
   <p class="eyebrow a" style="--i:0">03 · Marco aplicativo · Mostrar software</p>
   <h2 class="title a" style="--i:1">Demostración en Vensim</h2>
   <div class="row grow" style="gap:40px">
@@ -403,17 +393,17 @@
       <div class="row s step-chk" style="gap:22px; align-items:center; --i:3"><span class="chk" title="Clic para marcar"><i data-i="check"></i></span><p class="txt" style="color:var(--ink)"><b>Ctrl+T</b> y <b>Ctrl+U</b> → Model is OK · Units are OK</p></div>
       <div class="row s step-chk" style="gap:22px; align-items:center; --i:4"><span class="chk" title="Clic para marcar"><i data-i="play"></i></span><p class="txt" style="color:var(--ink)"><b>Run</b>: simula las 72 horas</p></div>
       <div class="row s step-chk" style="gap:22px; align-items:center; --i:5"><span class="chk" title="Clic para marcar"><i data-i="chart"></i></span><p class="txt" style="color:var(--ink)">Clic en <b>pH del agua</b> → botón <b>Graph</b></p></div>
-      <div class="row s step-chk" style="gap:22px; align-items:center; --i:6"><span class="chk" title="Clic para marcar"><i data-i="loop"></i></span><p class="txt" style="color:var(--ink)"><b>Loops</b>: aparece el bucle B2 (pH → cal → pH)</p></div>
+      <div class="row s step-chk" style="gap:22px; align-items:center; --i:6"><span class="chk" title="Clic para marcar"><i data-i="loop"></i></span><p class="txt" style="color:var(--ink)">Clic en <b>pH del agua</b> → <b>Loops</b>: aparece el bucle B2 (pH → cal)</p></div>
       <div class="row s step-chk" style="gap:22px; align-items:center; --i:7"><span class="chk" title="Clic para marcar"><i data-i="sliders"></i></span><p class="txt" style="color:var(--ink)"><b>SyntheSim</b>: ganancia de cal = 0 → el pH se desploma</p></div>
-      <p class="hint a" style="--i:8">Clic en cada paso para marcarlo como hecho durante la demo</p><p class="pill a" style="align-self:flex-start; --i:8">Plan B: si la PC falla, usar las capturas</p>
+      <p class="hint a" style="--i:8">Clic en cada paso para marcarlo como hecho durante la demo</p><p class="pill a" style="align-self:flex-start; --i:8">Plan B: si Vensim falla, mostrar el diagrama y el gráfico de la derecha</p>
     </div>
     <div class="col grow" style="gap:16px">
-      <div class="figbox grow p" style="--i:3"><img class="zoomable" src="img/vensim_ventana.png" alt="Ventana de Vensim con el modelo" style="width:100%; height:100%"></div>
-      <div class="figbox grow p" style="--i:4"><img class="zoomable" src="img/vensim_grafico.png" alt="Gráfico del pH en Vensim" style="width:100%; height:100%"></div>
+      <div class="figbox grow p" style="--i:3; padding:10px" id="softForr"></div>
+      <div class="figbox grow p" style="--i:4; padding:12px 16px; display:flex; flex-direction:column" id="softPH"><p class="small"><b>pH del agua</b> · lo que muestra Graph en Vensim</p><svg class="chart" viewBox="0 0 900 260" style="flex:1"></svg></div>
     </div>
   </div>
   <p class="foot">Guía de cada botón: GUIA_VENSIM.md</p>
-  <aside class="notes">Ahora lo mostramos en Vensim. (Alt+Tab a Vensim) Abrimos el modelo. Control+T: “Model is OK”; Control+U: “Units are OK”. Presionamos Run y simula las 72 horas en menos de un segundo. Clic en pH del agua y en Graph: baja con la lluvia y se recupera. Con Loops vemos el bucle de la cal. Y con SyntheSim, si llevamos la ganancia de cal a cero, el pH se desploma. Reset All Sliders para volver. (Alt+Tab a la presentación).</aside>
+  <aside class="notes">Ahora lo mostramos en Vensim. (Alt+Tab a Vensim) Abrimos el modelo: son solo tres niveles. Control+T: “Model is OK”; Control+U: “Units are OK”. Presionamos Run y simula las 72 horas. Clic en pH del agua y en Graph: baja con la lluvia y se recupera. Con Loops vemos el bucle de la cal. Y con SyntheSim, si llevamos la ganancia de cal a cero, el pH se desploma. (Alt+Tab a la presentación).</aside>
 </section>
 
 <!-- ============ 17. CONCLUSIONES Y RECOMENDACIONES ============ -->
@@ -422,8 +412,8 @@
   <h2 class="title a" style="--i:1">Lo que aprendimos y lo que sigue</h2>
   <div class="row grow" style="gap:36px; align-items:flex-start">
     <div class="grow" style="display:grid; grid-template-columns:1fr 1fr; gap:22px">
-      <div class="card ok p" style="--i:2"><div class="cic"><i data-i="bulb"></i></div><p class="ct">El pH une todo</p><p class="cx">El coagulante lo baja, la cal lo sube y él decide cómo funcionan coagulación y cloro</p></div>
-      <div class="card ok p" style="--i:3"><div class="cic"><i data-i="check"></i></div><p class="ct">Objetivos cumplidos</p><p class="cx">Modelo validado: Model OK, Units OK, error de 0,11 %</p></div>
+      <div class="card ok p" style="--i:2"><div class="cic"><i data-i="bulb"></i></div><p class="ct">El pH une todo</p><p class="cx">El coagulante lo baja, la cal lo sube y de él depende qué tan bien se quita la turbidez</p></div>
+      <div class="card ok p" style="--i:3"><div class="cic"><i data-i="check"></i></div><p class="ct">Objetivos cumplidos</p><p class="cx">Modelo de 3 niveles validado: Model OK, Units OK, error de 0,20 %</p></div>
       <div class="card bad p" style="--i:4"><div class="cic"><i data-i="scale"></i></div><p class="ct">Cal sí, cloro de más no</p><p class="cx">Sin cal el pH cae a 5,57; el exceso de cloro saca al agua de la norma</p></div>
       <div class="card bad p" style="--i:5"><div class="cic"><i data-i="rain"></i></div><p class="ct">Lluvia fuerte → filtración</p><p class="cx">Ningún ajuste químico baja la turbidez de 5 NTU</p></div>
     </div>
@@ -435,7 +425,7 @@
       <p class="txt" style="color:var(--ink)"><i data-i="cap" class="ri"></i> Usar el modelo para capacitar operadores</p>
     </div>
   </div>
-  <aside class="notes">Para concluir: cumplimos los objetivos con un modelo validado. La conclusión principal es que el pH une todo el tratamiento, así que coagulante, cloro y cal deben ajustarse juntos. La cal es indispensable, el cloro de más saca al agua de la norma y con lluvia fuerte hace falta filtración. Recomendamos calibrar con datos de EPSAS, agregar la filtración, subir la cal junto con el coagulante y usar el modelo para capacitar.</aside>
+  <aside class="notes">Para concluir: cumplimos los objetivos con un modelo sencillo de tres niveles y validado. La conclusión principal es que el pH une todo: coagulante, cal y cloro deben ajustarse juntos. La cal es indispensable, el cloro de más saca al agua de la norma y con lluvia fuerte hace falta filtración. Recomendamos calibrar con datos de EPSAS, agregar la filtración, subir la cal junto con el coagulante y usar el modelo para capacitar.</aside>
 </section>
 
 <!-- ============ 18. GRACIAS ============ -->
@@ -445,7 +435,7 @@
   <div class="card a" style="--i:2; border-left:10px solid var(--teal); width:1300px"><p class="txt" style="color:var(--ink); font-size:36px">El pH une todo el tratamiento: <b>coagulante, cloro y cal</b> se ajustan juntos, no por separado.</p></div>
   <div class="row f" style="--i:3; gap:22px; align-items:center"><img src="img/logo_umsa.png" alt="UMSA" style="height:96px"><p class="txt">Universidad Mayor de San Andrés · Carrera de Informática</p></div>
   <p class="txt a" style="--i:4"><b>Grupo 17</b> · SIS-262 Dinámica de Sistemas · UMSA · II-2026</p>
-  <aside class="notes">Muchas gracias. En resumen: el pH une todo el tratamiento. ¿Tienen alguna pregunta? (Para preguntas: GUIA_DE_ESTUDIO.md, sección 10).</aside>
+  <aside class="notes">Muchas gracias. En resumen: el pH une todo el tratamiento. ¿Tienen alguna pregunta? (Para preguntas: GUIA_DE_ESTUDIO.md).</aside>
 </section>
 
 </div>
